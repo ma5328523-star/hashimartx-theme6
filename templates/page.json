@@ -1,0 +1,17 @@
+{
+  "name": "Page",
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "heading": "Store Story",
+        "subheading": "Designed for premium brands & modern storefronts.",
+        "banner_image": "",
+        "show_banner": true
+      }
+    }
+  },
+  "order": [
+    "main-page"
+  ]
+}
